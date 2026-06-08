@@ -13,7 +13,7 @@
 <!-- PROFILE BADGES -->
 <p>
   <img src="https://img.shields.io/badge/Focus-Staff-58a6ff?style=for-the-badge" alt="focus"/>
-  <img src="https://img.shields.io/badge/9+_Years-On_GitHub-58a6ff?style=for-the-badge" alt="years"/>
+  <img src="https://img.shields.io/badge/12+_Years-On_GitHub-58a6ff?style=for-the-badge" alt="years"/>
   <img src="https://img.shields.io/badge/7-Stars_Earned-58a6ff?style=for-the-badge" alt="stars"/>
   <img src="https://komarev.com/ghpvc/?username=easabbir&style=for-the-badge&color=58a6ff" alt="views"/>
 </p>
